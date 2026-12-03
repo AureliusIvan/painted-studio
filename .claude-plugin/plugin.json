@@ -1,0 +1,19 @@
+{
+  "name": "painted-studio",
+  "version": "0.1.0",
+  "description": "AI Training Indonesia's pipeline for short hand-painted animated films on the painted-animation engine: brief, one Fable animator agent, motion strips, Haiku QA, synthesised score, plus standard modules for a no-outline light style, hands and portable characters.",
+  "author": {
+    "name": "Aurelius Ivan Wijaya, AI Training Indonesia (aitraining.id)"
+  },
+  "homepage": "https://aitraining.id",
+  "keywords": [
+    "animation",
+    "painted",
+    "watercolour",
+    "p5.brush",
+    "video",
+    "storytelling",
+    "training"
+  ],
+  "license": "MIT"
+}
